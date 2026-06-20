@@ -9,6 +9,7 @@
 - [Main Service](https://github.com/pepegazxc/MainService-appealsProject.git)
 - [Gateway](https://github.com/pepegazxc/Gateway-appealsProject.git)
 - [Help Service](https://github.com/pepegazxc/HelpService-appealsProject.git)
+- [Notification Service](https://github.com/pepegazxc/NotificationService-appealsProject.git)
 
 ## 🛠️ Tech Stack
 - Java 21
@@ -16,20 +17,24 @@
 - Microservices Architecture
 - REST API
 - Docker
+- Apache Kafka
 
 ## ⚙️ Services Technologies
 
 - **Registration Service:**
-  Spring Security, JWT, PostgreSQL, Redis, Flyway, Maven, Spring Mail
+  Spring Security, JWT, PostgreSQL, Redis, Flyway, Maven, 
 
 - **Main Service:**
-  PostgreSQL, Flyway, Maven
+  PostgreSQL, Flyway, Maven, Spring Feign
 
 - **Gateway:**
   Spring Cloud Gateway,Spring Security, OAuth2, Maven
 
 - **Help Service:**
   PosgreSQL, Docker Compose, Gradle
+
+- **Notification Service**
+  Apache Kafka, Docker Compose, Maven, Java Main
 
 ## 🚀 Project Launch
 
@@ -38,8 +43,8 @@ Manual local startup is available service by service.
 
 ## 🧩 Plans
 
-- [ ] Create docker container with services for launch
-- [ ] Create Notification Service
+- [x] Create docker container with services for launch
+- [x] Create Notification Service
       
 ## ✉️ Contacts
 
